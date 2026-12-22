@@ -1,0 +1,26 @@
+# Build products and release binaries
+build/
+bin/
+release/
+*.spec
+
+# Converted media data
+output/metadata.csv
+output/frames.csv
+output/conversion_success.flag
+
+# Local smoke-test assets
+assets/smoke.png
+assets/smoke.gif
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Excel temporary files
+~$*.xlsm
+
+# Operating-system files
+.DS_Store
+Thumbs.db
